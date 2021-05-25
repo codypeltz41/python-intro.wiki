@@ -1,0 +1,3 @@
+Welcome! Check out these [Python projects for beginners](https://favtutor.com/blog-details/7-Python-Projects-For-Beginners) It contains a number of projects that will be great for beginners.  It reviews almost exclusively concepts that were covered in class but is far simpler than our calculator. If you found the class overwhelming, this is a good place to start.
+
+If that project seems to easy, take a look at projects 1 and 2. And if those are too easy, projects 4 and 5 start ramping up in difficulty.
